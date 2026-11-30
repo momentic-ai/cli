@@ -1,5 +1,11 @@
 # momentic
 
+## 3.75.1
+
+### Patch Changes
+
+- 00b6ade: Copy complete saved run output values
+
 ## 3.75.0
 
 ### Minor Changes
