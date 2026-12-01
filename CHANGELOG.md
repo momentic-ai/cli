@@ -1,5 +1,12 @@
 # momentic
 
+## 3.75.2
+
+### Patch Changes
+
+- 55010b9: `momentic init` turns on result classification in the new `momentic.config.yaml`.
+- 24d6f5b: Security hardening for logging.
+
 ## 3.75.1
 
 ### Patch Changes
