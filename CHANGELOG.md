@@ -1,5 +1,11 @@
 # momentic
 
+## 3.75.3
+
+### Patch Changes
+
+- f5c844f: Connect the QA CLI through browser onboarding; time out stalled sign-in requests.
+
 ## 3.75.2
 
 ### Patch Changes
