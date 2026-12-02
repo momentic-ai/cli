@@ -1,5 +1,20 @@
 # momentic
 
+## 3.76.0
+
+### Minor Changes
+
+- 9b23922: `MOMENTIC_SHELL_VARIABLES` takes a comma-separated list of variable names. For each listed name the shell sets, its value overrides the environment's value for that variable. No other shell variables are read through the list, and the list never supplies `MOMENTIC_API_KEY`. (`inheritFromShell: true` still copies the whole shell, as before.)
+
+### Patch Changes
+
+- f5914f1: Security hardening for editor transport.
+- b0271b7: Improve screen reader navigation in the local web and mobile editor sidebars.
+- 5770251: Prevent Browse from briefly showing the wrong folder.
+- 87be868: Prevent unsaved test labels from appearing in local editors.
+- 2814100: Security fixes.
+- 560acff: Stop logging typed values when a preset step fails.
+
 ## 3.75.3
 
 ### Patch Changes
