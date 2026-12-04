@@ -1,5 +1,16 @@
 # momentic
 
+## 3.76.1
+
+### Patch Changes
+
+- 7a4b1e0: Stop AI steps from targeting hidden elements that cannot be scrolled into view, such as inputs parked off the page.
+- 992891e: `momentic lint` now warns about step fields it doesn't recognize, such as `target` under `type`. The step still runs without them, as before.
+- 76d30d7: Keep the browser usable after a page stops responding while a slow navigation finishes, instead of failing every later step.
+- 776547e: Improve model latency and cache hit rate for agents.
+- 3dbf314: Document how to validate saved browser tests for unattended runs in the bundled `momentic-test` skill.
+- 992891e: The `momentic-test` skill now runs approved side-effect steps once in the authoring session instead of rerunning the whole test
+
 ## 3.76.0
 
 ### Minor Changes
