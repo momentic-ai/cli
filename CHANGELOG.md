@@ -1,5 +1,12 @@
 # momentic
 
+## 3.76.2
+
+### Patch Changes
+
+- 154064e: Security hardening for tracing.
+- 496a3aa: MCP browser sessions now use a tunnel: `momentic mcp --tunnel <name>` (or `MOMENTIC_TUNNEL`) starts session browsers as hosted browsers through that tunnel, as `momentic run --tunnel` does. A page that fails with `ERR_SSL_UNRECOGNIZED_NAME_ALERT` now says the browser may be on a network without access to the application.
+
 ## 3.76.1
 
 ### Patch Changes
