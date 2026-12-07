@@ -1,5 +1,15 @@
 # momentic
 
+## 3.76.3
+
+### Patch Changes
+
+- 307cca3: Saved test results and Allure reports show templates instead of substituted values for typed text and templated request headers and URLs, and omit templated request bodies.
+- 72527da: Use organization instead of workspace in CLI messages and setup copy.
+- ec269b2: Clarify Momentic target and host guidance.
+- 5d99688: Security dependency updates.
+- 8936f68: Keep the run archive URL editable until you submit it, and let you correct it after a failed load.
+
 ## 3.76.2
 
 ### Patch Changes
