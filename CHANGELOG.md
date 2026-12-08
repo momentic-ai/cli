@@ -1,5 +1,18 @@
 # momentic
 
+## 3.76.4
+
+### Patch Changes
+
+- 73ebed8: Preserve images and other binary response bodies in browser route mocks.
+- c21ad4c: Show how to delay returning the original response from a route mock, and correct the response generator hints in the browser test editor.
+- c945a3e: Fix browser installation and launch on Ubuntu 26.04 and newer Ubuntu-family systems.
+- 6652673: Bump the bundled brace-expansion to 5.0.12 and fast-uri to 3.1.9 for security advisories.
+- d26d04a: Bump bundled dependencies with security advisories: glob to 13.0.7, hono to 4.13.16, @hono/node-server to 2.1.6 and joi to 18.3.1 in `momentic`; glob to 13.0.7, morgan to 1.12.1, ip-address to 10.7.4 and @appium/support to 7.2.6 in `momentic-mobile`.
+- a89befb: Fix hover and clicks opening the wrong repository row in Safari.
+- 859199f: Fix variable display in the editor.
+- 0ccb63e: Support GitHub pull request test summaries from Expo Workflows without Git metadata overrides.
+
 ## 3.76.3
 
 ### Patch Changes
