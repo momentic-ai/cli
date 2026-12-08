@@ -1,5 +1,12 @@
 # momentic
 
+## 3.76.5
+
+### Patch Changes
+
+- 55d7139: Speed up folder browsing in large local projects and keep folder contents visible when a refresh times out.
+- 3ce5154: Speed up local test and module discovery for projects with simple recursive YAML globs.
+
 ## 3.76.4
 
 ### Patch Changes
