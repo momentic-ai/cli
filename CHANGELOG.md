@@ -1,5 +1,11 @@
 # momentic
 
+## 3.76.6
+
+### Patch Changes
+
+- 8efdf02: Keep all Switch Tab and Select Option methods visible in narrow editor panes.
+
 ## 3.76.5
 
 ### Patch Changes
