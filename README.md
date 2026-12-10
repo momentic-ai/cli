@@ -24,34 +24,15 @@ and hosted `momentic-hosted`. In Claude Code, use either the Momentic plugin or
 `install-mcp`, not both. See
 [coding agent setup](https://momentic.ai/docs/coding-agents/skills).
 
-## Get Started
+## Get started
 
-1. Log in to the [Momentic dashboard](https://app.momentic.ai) and generate an
-   API key.
+Follow the
+[web quickstart](https://momentic.ai/docs/quickstart/web#manual-setup) to run
+the workspace wizard and sign in through your browser. You don't need to create
+an API key for this setup.
 
-2. Install `momentic`:
-
-```bash
-npm install --save-dev momentic
-```
-
-3. Install browsers:
-
-```bash
-npx momentic install-browsers --all
-```
-
-4. Initialize a project:
-
-```bash
-npx momentic init
-```
-
-5. Start the app:
-
-```bash
-npx momentic app
-```
+If you prefer to install and initialize the CLI separately, see the
+[CLI reference](https://momentic.ai/docs/cli-reference/momentic/overview).
 
 ## Reporting Bugs
 
