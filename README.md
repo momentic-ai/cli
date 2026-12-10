@@ -1,6 +1,5 @@
 # momentic
 
-![](https://img.shields.io/badge/Node.js-20%2B-brightgreen?style=flat-square)
 [![npm]](https://www.npmjs.com/package/momentic)
 
 [npm]: https://img.shields.io/npm/v/momentic.svg?style=flat-square
@@ -61,10 +60,7 @@ We welcome your feedback. Ping us in Slack, or file a
 
 ## System Requirements
 
-- Node.js:
-  - Node 20: 20.19.0 or later
-  - Node 22: 22.12.0 or later
-  - Node 24: 24.0.0 or later
+- Node.js 22.12.0 or later in the 22.x series, or Node.js 24.0.0 or later.
 - Windows 10+, Windows Server 2016+, or Windows Subsystem for Linux (WSL).
 - macOS 13 Ventura, or macOS 14 Sonoma.
 - Debian 11, Debian 12, Ubuntu 20.04 or Ubuntu 22.04, Ubuntu 24.04, on x86-64
