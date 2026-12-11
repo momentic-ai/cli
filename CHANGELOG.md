@@ -1,5 +1,14 @@
 # momentic
 
+## 3.76.7
+
+### Patch Changes
+
+- 6a7a071: Show unexpired product updates regardless of signup date, and keep the floating card visible after closing the dialog.
+- 907fc72: `momentic import --exclude-secrets` writes variables marked secret in the dashboard as `${NAME}` references instead of their values, so `momentic.config.yaml` can be committed without them. Without the flag, import writes values as before.
+- 1e896b1: `momentic app`, `momentic results view` and the mobile editor now listen on localhost only.
+- ffcbd73: Say how long a timed-out request to the Momentic API waited instead of showing an empty error.
+
 ## 3.76.6
 
 ### Patch Changes
