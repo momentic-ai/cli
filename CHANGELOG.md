@@ -1,5 +1,11 @@
 # momentic
 
+## 3.76.8
+
+### Patch Changes
+
+- b6beb96: Fix intermittent errors when opening tests in the local editor while environment files load.
+
 ## 3.76.7
 
 ### Patch Changes
