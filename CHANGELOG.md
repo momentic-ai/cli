@@ -1,5 +1,11 @@
 # momentic
 
+## 3.77.0
+
+### Minor Changes
+
+- 8c6729c: Use local MCP tools for documentation, run history, and quarantines with one CLI sign-in.
+
 ## 3.76.8
 
 ### Patch Changes
