@@ -1,5 +1,12 @@
 # momentic
 
+## 3.77.1
+
+### Patch Changes
+
+- 64e5313: Give large files more time to upload and explain why files of 50 MiB or more cannot be uploaded.
+- eafab95: Improve how web tests recover from failed steps. AI actions now switch to the backup provider sooner when the primary model is unavailable.
+
 ## 3.77.0
 
 ### Minor Changes
