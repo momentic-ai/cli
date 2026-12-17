@@ -1,5 +1,13 @@
 # momentic
 
+## 3.77.2
+
+### Patch Changes
+
+- 65053c2: Show a centered empty state for empty folders and an empty assets list in the local app.
+- 4824e1d: Keep the Run button and its dropdown aligned when resizing the editor with setup or teardown enabled.
+- 9b327fe: The `momentic-test` skill now creates every new test with `momentic_test_create`, says when to write steps directly in YAML and when to build them live with the MCP tools, and describes creating and removing test data as best practice in shared environments.
+
 ## 3.77.1
 
 ### Patch Changes
