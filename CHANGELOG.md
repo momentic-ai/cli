@@ -1,5 +1,14 @@
 # momentic
 
+## 3.77.3
+
+### Patch Changes
+
+- c7dd76e: With `login --no-browser`, the sign-in prompt now says to open the link instead of saying it is opening a browser.
+- 3f1cf0d: Hide authorization and cookie values when inspecting a network request.
+- ab112d3: Fix route mocks that set several cookies: passing the original response through no longer fails with a 500, and every cookie now reaches the page.
+- ccc6bd3: Skills and install-mcp next steps only suggest login when you aren't signed in, and browser installs explain system library installs and print a manual command when they fail. The momentic-test skill tells agents to fix lint warnings, since lint exits 0 when a step has a field it ignores. When qa web runs the Momentic CLI, its skills and install-mcp next steps name `qa web` commands.
+
 ## 3.77.2
 
 ### Patch Changes
