@@ -1,5 +1,14 @@
 # momentic
 
+## 3.77.4
+
+### Patch Changes
+
+- 029e645: Fix closing blank browser tabs.
+- a5b6e3c: Bump bundled js-yaml to 4.3.3 to fix a denial-of-service advisory.
+- 009c13f: Failed commands exit without trying to run or download a separate Playwright install.
+- 618d007: CLI upgrades keep Momentic in production dependencies if your project already lists it there.
+
 ## 3.77.3
 
 ### Patch Changes
