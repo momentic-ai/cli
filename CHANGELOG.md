@@ -1,5 +1,13 @@
 # momentic
 
+## 3.77.5
+
+### Patch Changes
+
+- 2c812cc: CSS element checks now make their final check at the configured timeout without starting another wait for the selector.
+- 2c812cc: When tests share step or command IDs, `momentic check duplicate-ids --fix` now keeps those IDs in the oldest file and assigns new ones to newer copies.
+- 2c812cc: When a click fails on a native dropdown, the error message now suggests the Select option step.
+
 ## 3.77.4
 
 ### Patch Changes
