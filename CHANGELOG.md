@@ -1,5 +1,24 @@
 # momentic
 
+## 3.78.0
+
+### Minor Changes
+
+- cefa162: Search, read and save reusable testing guidance for Mo and individual CLI agents from either MCP server.
+
+### Patch Changes
+
+- 8eb7ae9: Agents now report missing, broken or confusing Momentic tools with a task, kind, impact and description.
+- f4eef49: MCP now uses the active session’s step IDs on web, iOS, and Android and reports an error if a run never reaches the requested start step.
+- dff297c: security fixes
+- c91c5dc: Help, error messages, and test results show commands for the CLI you ran. If you use `momentic` or `momentic-mobile`, keep using the same commands.
+
+  `qa web run` now runs tests without Git installed, just like `momentic run`.
+
+  `qa` now uses the published `momentic` and `momentic-mobile` packages for its runtime packs. If a pack fails to load, the error code identifies whether `qa` failed to fetch the manifest, install the pack, or start the runtime.
+
+  Set `MOMENTIC_DISABLE_TELEMETRY=1` or `DO_NOT_TRACK=1` to disable CLI telemetry. You can still upload test results with `--upload-results`.
+
 ## 3.77.5
 
 ### Patch Changes
